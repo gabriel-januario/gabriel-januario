@@ -61,14 +61,15 @@ Nesse caminho aprendi o que separa uma ferramenta que é usada de uma que é aba
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Python](https://img.shields.io/badge/Python_(em_estudo)-3776AB?style=flat-square&logo=python&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+![Python](https://img.shields.io/badge/Python_(em_desenvolvimento)-3776AB?style=flat-square&logo=python&logoColor=white)
 
 | Área | Ferramentas e práticas |
 |---|---|
-| Dados e BI | Excel, SQL, Power BI, modelagem de dados, indicadores (KPIs) |
-| Desenvolvimento com IA | React, TypeScript, SQLite e testes automatizados no PULSO, com IA generativa como apoio · Python (em estudo) |
+| Dados e BI | Excel, Power Query, Power BI, SQL, modelagem de dados, indicadores (KPIs) |
+| Automação e integração | n8n, APIs HTTP, webhooks e JSON · React, TypeScript, SQLite e testes automatizados no PULSO, com IA generativa como apoio · Python (em desenvolvimento) |
 | Sistemas corporativos | ERP Senior, SAP, Protheus, Dynamics 365 · vivência com APS/MES |
-| Gestão e métodos | Scrum (PSM I), mapeamento de processos, melhoria contínua, Microsoft Project, Spider Project |
+| Gestão e métodos | Lean Six Sigma, VSM, Scrum, análise de negócios e requisitos, S&OP, Microsoft Project, Spider Project |
 
 ## Como uso IA
 
@@ -77,7 +78,12 @@ Uso IA generativa para acelerar programação, refatoração e testes. **O probl
 ## Formação e certificação
 
 - **Tecnólogo em Gestão da Produção Industrial** · FATEC Sertãozinho
+- **Green Belt Lean Six Sigma** · PUC-Campinas
 - **Professional Scrum Master I (PSM I)** · Scrum.org
+- **Gestão de Projetos** · FGV Educação Executiva
+- **Fundamentals of Business Analysis** · Coursera
+- **HubSpot Revenue Operations** e **Sales Hub** · HubSpot Academy
+- **Engenharia de Agentes de IA** (em curso) · Alura
 
 ---
 
