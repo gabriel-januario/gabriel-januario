@@ -23,7 +23,7 @@ Nesse caminho aprendi o que separa uma ferramenta que é usada de uma que é aba
 
 ## Como eu gero valor
 
-| | |
+| Como | O que faço |
 |---|---|
 | **Processo → regra** | Mapeio o processo com quem executa, identifico as exceções e transformo conhecimento tácito em regras documentadas e testáveis. |
 | **Dado → decisão** | Integro e concilio dados de fontes diferentes (ERP, apontamentos, planilhas) e entrego indicadores que respondem às perguntas reais da gestão. |
@@ -36,7 +36,7 @@ Nesse caminho aprendi o que separa uma ferramenta que é usada de uma que é aba
 
 <a href="https://github.com/gabriel-januario/pulso"><img src="https://raw.githubusercontent.com/gabriel-januario/pulso/main/docs/img/visao-geral.jpg" alt="PULSO: visão geral de utilização, capacidade e perdas" width="100%"></a>
 
-| | |
+| Dimensão | Destaque |
 |---|---|
 | **Escopo** | 16 telas: painel BI com filtro cruzado, análise mensal, perdas, manutenção, carteira e prazos, simulador de cenários, qualidade dos dados, horas extras e calendário |
 | **Dados** | ~29 mil registros em banco relacional (SQLite), com chaves, visões e consultas SQL |
