@@ -1,55 +1,89 @@
+<div align="center">
+
 # Gabriel Januário
 
-**Citizen Developer · PPCP e Operações Industriais · Automação e Dados para o chão de fábrica**
+### Desenvolvedor Low-Code · Automação de Processos · Análise de Dados e BI
 
-Sou da indústria metalmecânica há mais de 13 anos, do chão de fábrica ao Planejamento, Programação e Controle da Produção (PPCP). Conheço o problema por dentro, então construo as ferramentas que a operação precisa: transformo dados de apontamento e de ERP em indicadores, automações e aplicações que apoiam decisões de capacidade, sequenciamento e prazo.
+Transformo processos manuais e dados dispersos em ferramentas de decisão confiáveis.<br>
+13+ anos em operações, planejamento e controle, agora aplicados a qualquer área que dependa de processo e dado.
 
-Trabalho como citizen developer: parto da regra de negócio, valido cada número com a operação e uso ferramentas de dados, low-code e IA generativa para entregar rápido e com qualidade.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Gabriel_Januário-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/gabriel-janu%C3%A1rio1)
+[![Case PULSO](https://img.shields.io/badge/Case-PULSO-0E1D2C?style=flat-square&logo=github&logoColor=white)](https://github.com/gabriel-januario/pulso)
+[![Demonstração](https://img.shields.io/badge/Demonstração-ao_vivo-2563C9?style=flat-square&logo=googlechrome&logoColor=white)](https://gabriel-januario.github.io/pulso/)
 
-[LinkedIn](https://linkedin.com/in/gabriel-janu%C3%A1rio1) · [Case PULSO](https://github.com/gabriel-januario/pulso) · [Demonstração interativa](https://gabriel-januario.github.io/pulso/)
+</div>
 
-## O que eu faço
+---
 
-- **Traduzo o processo em regra.** Defino como cada indicador é calculado (dia produtivo, capacidade, perdas, hora extra) antes de construir qualquer tela.
-- **Transformo dados operacionais em decisão.** Concilio programação e execução, organizo a base e entrego painéis que respondem a perguntas da gestão.
-- **Automatizo o que é repetitivo.** Substituo horas de planilha a cada fechamento por cálculo automático, relatórios em PDF e planilhas com fórmulas auditáveis.
-- **Garanto que o número está certo.** Documento as fórmulas, trato as exceções e valido os resultados com testes antes de publicar.
+## Sobre mim
 
-## Projeto em destaque · PULSO
+Sou um profissional de **negócios que constrói tecnologia**, o perfil que o mercado chama de *citizen developer*. Passei mais de 13 anos na indústria, do chão de fábrica ao Planejamento, Programação e Controle da Produção (PPCP), fazendo a ponte entre a operação, a liderança e os sistemas.
 
-Sistema de análise de desempenho da usinagem, criado para responder a uma pergunta de PPCP: **qual grupo de máquinas investigar antes da próxima reunião de carga?**
+Nesse caminho aprendi o que separa uma ferramenta que é usada de uma que é abandonada: **regra de negócio clara, dado confiável e número que fecha**. Hoje aplico isso com dados, automação, low-code e IA generativa, e busco levar essa entrega para operações, finanças, tecnologia, serviços e qualquer área em que processo e decisão dependam de dado.
 
-O PULSO cruza apontamentos de produção, calendário fabril e escalas para calcular capacidade, utilização e perdas, do indicador consolidado até o apontamento de cada máquina. Nasceu como uma ferramenta de uso diário e evoluiu para uma aplicação web com motor de cálculo testado.
+## Como eu gero valor
 
-| Etapa | Como resolvi |
+| | |
 |---|---|
-| Problema | A pergunta "quanto da capacidade estamos usando?" exigia horas de planilha a cada fechamento. |
-| Regras de negócio | Dia produtivo de 06h às 06h; capacidade a partir dos turnos validados; apontamentos simultâneos contam uma vez; hora extra fora da utilização; parada de manutenção até o retorno da máquina. |
-| Solução | 16 telas (visão geral, painel BI, manutenção, perdas, carteira e prazos, simulador, qualidade dos dados, horas extras, calendário fabril), relatórios em PDF e Excel. |
-| Qualidade | 86 testes automatizados; a migração da versão de uso diário para a aplicação web foi validada número a número. |
-| Dados | Base de demonstração transformada, sem identificar empresa, máquinas ou pessoas. |
+| **Processo → regra** | Mapeio o processo com quem executa, identifico as exceções e transformo conhecimento tácito em regras documentadas e testáveis. |
+| **Dado → decisão** | Integro e concilio dados de fontes diferentes (ERP, apontamentos, planilhas) e entrego indicadores que respondem às perguntas reais da gestão. |
+| **Manual → automático** | Substituo rotinas repetitivas de planilha por cálculo automático, relatórios padronizados e exportações auditáveis. |
+| **Entrega → confiança** | Valido cada número com a área, documento fórmulas e decisões e uso testes automatizados para que nada mude sem controle. |
 
-[Roteiro da demonstração](https://github.com/gabriel-januario/pulso#roteiro-de-demonstra%C3%A7%C3%A3o) · [Regras de negócio](https://github.com/gabriel-januario/pulso/blob/main/docs/REGRAS-DE-NEGOCIO.md) · [Decisões de arquitetura](https://github.com/gabriel-januario/pulso/blob/main/docs/ARQUITETURA.md)
+## Projeto em destaque · [PULSO](https://github.com/gabriel-januario/pulso)
 
-## Entregas na indústria
+**Plataforma de análise de desempenho operacional**, construída a partir de uma dor real: responder "quanto da nossa capacidade estamos usando?" exigia horas de planilha a cada fechamento.
 
-- **Controle da produção digital.** Implantei um controle para rastrear o programado e o realizado. O processo foi aprovado pelo Sistema de Gestão da Qualidade (SGQ).
-- **Conciliação de dados e indicadores.** Cruzei a programação com os apontamentos do ERP Senior e desenvolvi indicadores de carga, capacidade e aderência à programação para análise de desvios com as áreas operacionais.
+<a href="https://github.com/gabriel-januario/pulso"><img src="https://raw.githubusercontent.com/gabriel-januario/pulso/main/docs/img/visao-geral.jpg" alt="PULSO: visão geral de utilização, capacidade e perdas" width="100%"></a>
 
-## Como uso IA
+| | |
+|---|---|
+| **Escopo** | 16 telas: painel BI com filtro cruzado, análise mensal, perdas, manutenção, carteira e prazos, simulador de cenários, qualidade dos dados, horas extras e calendário |
+| **Dados** | ~29 mil registros em banco relacional (SQLite), com chaves, visões e consultas SQL |
+| **Regras de negócio** | 15 grupos de regras documentados: capacidade, união de intervalos, hora extra, paradas não declaradas, índice de qualidade do dado |
+| **Qualidade** | 86 testes automatizados; migração da versão em uso para a nova arquitetura validada número a número |
+| **Entrega** | Relatórios em PDF e Excel com fórmulas auditáveis; integração contínua publicando a demonstração a cada alteração |
 
-Uso IA generativa como apoio à programação, à refatoração e à escrita de testes. O problema, as regras de negócio e a validação dos resultados são meus: eu decido *o que* precisa ser verdade, a IA acelera o *como* e os testes garantem que o resultado continua correto.
+**O que o case demonstra, em qualquer setor:** tradução de processo em regra, modelagem e qualidade de dados, indicadores para decisão, simulação de cenários, documentação e governança de uma solução que já estava em uso.
+
+## Experiência que se transfere
+
+- **Controle digital do programado vs. realizado.** Implantei um controle digital da produção para rastrear o programado e o realizado. O processo foi aprovado pelo Sistema de Gestão da Qualidade (SGQ).
+- **Conciliação entre sistemas.** Cruzei a programação com os apontamentos do ERP Senior e criei indicadores de carga, capacidade e aderência para análise de desvios com as áreas operacionais.
+- **Ponte entre áreas.** Defino regras de negócio com a operação e a liderança e traduzo a necessidade da área em requisitos claros para sistemas e indicadores.
 
 ## Ferramentas
 
-| Área | Ferramentas |
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Python](https://img.shields.io/badge/Python_(em_estudo)-3776AB?style=flat-square&logo=python&logoColor=white)
+
+| Área | Ferramentas e práticas |
 |---|---|
-| Dados e indicadores | Excel, SQL, Power BI |
-| Desenvolvimento com apoio de IA | React, TypeScript e SQLite (no PULSO) · Python (em estudo) |
-| ERP e planejamento | ERP Senior, SAP, Protheus, Dynamics 365, Spider Project, Microsoft Project, vivência com APS/MES |
-| Métodos | Scrum (PSM I), mapeamento de processos, melhoria contínua |
+| Dados e BI | Excel, SQL, Power BI, modelagem de dados, indicadores (KPIs) |
+| Desenvolvimento com IA | React, TypeScript, SQLite e testes automatizados no PULSO, com IA generativa como apoio · Python (em estudo) |
+| Sistemas corporativos | ERP Senior, SAP, Protheus, Dynamics 365 · vivência com APS/MES |
+| Gestão e métodos | Scrum (PSM I), mapeamento de processos, melhoria contínua, Microsoft Project, Spider Project |
+
+## Como uso IA
+
+Uso IA generativa para acelerar programação, refatoração e testes. **O problema, as regras e a validação são meus**: eu decido o que precisa ser verdade, a IA acelera o como e os testes garantem que o resultado continua correto.
 
 ## Formação e certificação
 
-- Tecnólogo em Gestão da Produção Industrial · FATEC Sertãozinho
-- Professional Scrum Master I (PSM I)
+- **Tecnólogo em Gestão da Produção Industrial** · FATEC Sertãozinho
+- **Professional Scrum Master I (PSM I)** · Scrum.org
+
+---
+
+<div align="center">
+
+**Aberto a oportunidades** como Desenvolvedor Low-Code, Analista de Automação de Processos, Analista de Dados/BI ou Analista de Negócios.<br>
+[Fale comigo no LinkedIn](https://linkedin.com/in/gabriel-janu%C3%A1rio1)
+
+</div>
