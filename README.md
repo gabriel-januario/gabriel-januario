@@ -7,7 +7,7 @@
 Transformo processos manuais e dados dispersos em ferramentas de decisão confiáveis.<br>
 13+ anos em operações, planejamento e controle, agora aplicados a qualquer área que dependa de processo e dado.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Gabriel_Januário-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/gabriel-janu%C3%A1rio1)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Gabriel_Januário-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-janu%C3%A1rio)
 [![Case PULSO](https://img.shields.io/badge/Case-PULSO-0E1D2C?style=flat-square&logo=github&logoColor=white)](https://github.com/gabriel-januario/pulso)
 [![Demonstração](https://img.shields.io/badge/Demonstração-ao_vivo-2563C9?style=flat-square&logo=googlechrome&logoColor=white)](https://gabriel-januario.github.io/pulso/)
 
@@ -90,6 +90,6 @@ Uso IA generativa para acelerar programação, refatoração e testes. **O probl
 <div align="center">
 
 **Aberto a oportunidades** como Desenvolvedor Low-Code, Analista de Automação de Processos, Analista de Dados/BI ou Analista de Negócios.<br>
-[Fale comigo no LinkedIn](https://linkedin.com/in/gabriel-janu%C3%A1rio1)
+[Fale comigo no LinkedIn](https://www.linkedin.com/in/gabriel-janu%C3%A1rio)
 
 </div>
