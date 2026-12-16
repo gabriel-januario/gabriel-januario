@@ -33,7 +33,7 @@ Antes de escolher a ferramenta, procuro entender o fluxo: por onde a informaçã
 
 Transforma registros operacionais pouco confiáveis em indicadores para decisão, da entrada do arquivo ao relatório.
 
-<a href="https://github.com/gabriel-januario/pulso"><img src="https://raw.githubusercontent.com/gabriel-januario/pulso/main/docs/img/visao-geral.jpg?v=2" alt="PULSO: visão geral de utilização, capacidade e perdas" width="100%"></a>
+<a href="https://github.com/gabriel-januario/pulso"><img src="https://raw.githubusercontent.com/gabriel-januario/pulso/main/docs/img/visao-geral.jpg?v=3" alt="PULSO: visão geral de utilização, capacidade e perdas" width="100%"></a>
 
 | O que observar | Onde está |
 |---|---|
