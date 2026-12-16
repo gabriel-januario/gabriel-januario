@@ -1,49 +1,62 @@
-<img src="assets/apresentacao.png" width="100%" alt="Gabriel Januário, Analista de Processos e Automação. Mapeio o processo, defino os requisitos e automatizo o que faz sentido. Ilustração da carga de demonstração do PULSO: 202 registros recebidos, 192 aceitos e 10 para revisão.">
+# Gabriel Januário
 
-**[LinkedIn](https://www.linkedin.com/in/gabrieljanuario-processos)** &nbsp;|&nbsp; **[Case PULSO](https://github.com/gabriel-januario/pulso)** &nbsp;|&nbsp; **[Demonstração ao vivo](https://gabriel-januario.github.io/pulso/)**
+**Analista de Sistemas e Processos | Business Analysis | Engenharia de Requisitos | BPMN | Automação de Processos | Lean Six Sigma Green Belt**
 
-Venho de operações em que um erro de informação custa prazo e dinheiro. Por isso, antes de escolher a ferramenta, procuro entender por onde a informação passa, onde trava, qual regra decide e o que acontece quando algo falha.
+Conecto conhecimento de operações, sistemas empresariais e tecnologia para transformar necessidades de negócio em requisitos verificáveis, processos mais confiáveis e soluções digitais orientadas a resultados.
 
-Só depois decido se a solução é simplificar, integrar ou automatizar.
+[**LinkedIn**](https://www.linkedin.com/in/gabrieljanuario-processos) · [**Case técnico PULSO**](https://github.com/gabriel-januario/pulso) · [**Demonstração interativa**](https://gabriel-januario.github.io/pulso/)
 
-## PULSO: da entrada do arquivo ao indicador
+## Projeto em destaque — PULSO
 
-O desenho acima é uma execução da carga de demonstração. Cada traço é um registro. O que está correto entra na base; o que está errado vai para uma pessoa revisar, com o motivo ao lado.
+**Plataforma de inteligência operacional** que transforma apontamentos de produção em indicadores de capacidade, utilização, perdas e prazos, com regras de negócio explícitas e rastreáveis.
 
-<a href="https://gabriel-januario.github.io/pulso/"><img src="https://raw.githubusercontent.com/gabriel-januario/pulso/main/docs/img/visao-geral.jpg?v=3" alt="Tela do PULSO com utilização, capacidade e perdas" width="100%"></a>
+<a href="https://gabriel-januario.github.io/pulso/"><img src="https://raw.githubusercontent.com/gabriel-januario/pulso/main/docs/img/visao-geral.jpg?v=3" alt="Tela do PULSO com indicadores de utilização, capacidade e perdas" width="100%"></a>
 
-| Se você quer avaliar | Veja |
+| O que o projeto demonstra | Evidência técnica |
 |---|---|
-| Como transformo um processo em automação | [Carga diária com n8n](https://github.com/gabriel-januario/pulso/blob/main/docs/AUTOMACAO.md): fluxo, 10 regras de validação e tratamento de falhas |
-| Como escrevo regras de negócio | [15 grupos de regras](https://github.com/gabriel-januario/pulso/blob/main/docs/REGRAS-DE-NEGOCIO.md), com definições e exceções |
-| Como justifico uma escolha | [Decisões de arquitetura](https://github.com/gabriel-januario/pulso/blob/main/docs/ARQUITETURA.md), com as alternativas descartadas |
-| Se o resultado é confiável | [110 testes automatizados](https://github.com/gabriel-januario/pulso/tree/main/tests), executados a cada publicação |
+| Análise de negócios e engenharia de requisitos | [15 grupos de regras de negócio](https://github.com/gabriel-januario/pulso/blob/main/docs/REGRAS-DE-NEGOCIO.md), com definições, exemplos e exceções |
+| Processos, automação e integração | [Carga diária com n8n](https://github.com/gabriel-januario/pulso/blob/main/docs/AUTOMACAO.md), 10 regras de validação e fila de revisão humana |
+| Modelagem e integridade de dados | [Schema SQLite](https://github.com/gabriel-januario/pulso/blob/main/db/schema.sql) e consultas SQL |
+| Engenharia de soluções | [Decisões de arquitetura](https://github.com/gabriel-januario/pulso/blob/main/docs/ARQUITETURA.md), separação entre motor de cálculo, dados e interface |
+| Qualidade e homologação | [110 testes automatizados documentados](https://github.com/gabriel-januario/pulso/tree/main/tests) e integração contínua |
 
-Os dados são fictícios e gerados por código. Usei IA na programação e [explico onde ela entrou](https://github.com/gabriel-januario/pulso#como-este-projeto-foi-constru%C3%ADdo).
+**Stack do projeto:** React, TypeScript, SQLite, SQL e n8n. A demonstração utiliza dados 100% fictícios, gerados por código.
+
+### Da regra de negócio à solução
+
+Dois apontamentos simultâneos no mesmo recurso não duplicam a capacidade utilizada. O motor calcula a união dos intervalos de produção, em vez de simplesmente somar horas. Essa é uma das regras que conectam o processo industrial à validação do software.
+
+Meu papel inclui a definição dos problemas empresariais, regras dos indicadores, requisitos e critérios de validação. Utilizei IA para apoiar a programação, refatoração e testes; a [documentação do projeto](https://github.com/gabriel-januario/pulso#como-este-projeto-foi-constru%C3%ADdo) explicita essa divisão, inclusive a maior participação da IA na automação e na geração de dados.
 
 ## Experiência aplicada
 
-**Controle digital aprovado em auditoria, na Brumazi.** Levantei necessidades com planejamento, engenharia, produção e qualidade. Defini requisitos e critérios de aceitação, desenvolvi e implantei a solução, aprovada pelo Sistema de Gestão da Qualidade.
+- **Brumazi — Controle Digital da Produção:** levantamento de necessidades com planejamento, engenharia, produção e qualidade; requisitos, regras de negócio, critérios de aceite, desenvolvimento e implantação de solução aprovada pelo Sistema de Gestão da Qualidade.
+- **Mult Engrenagens — Planejamento e melhoria de processos:** contribuição para redução de aproximadamente 25% dos atrasos produtivos por meio da revisão de prioridades e alinhamento interfuncional.
+- **Zanini Renk — Processos e sistemas de produção:** análise de restrições, mapeamento de perdas com VSM, indicadores e dados de sistemas APS/MES para apoiar decisões operacionais.
 
-**Cerca de 25% menos atrasos, na Mult Engrenagens.** Contribuí para o resultado com a revisão de prioridades e o alinhamento entre produção, engenharia, logística e qualidade.
+## Áreas de atuação e desenvolvimento
 
-**Fluxos mapeados com VSM, na Zanini Renk.** Localizei esperas, gargalos e perdas entre etapas, usando dados dos sistemas de planejamento e execução.
-
-## Com o que trabalho
-
-| Área | Ferramentas e métodos |
+| Competência | Ferramentas e métodos |
 |---|---|
-| **Processos e requisitos** | BPMN, VSM, DMAIC, regras de negócio, critérios e testes de aceitação |
-| **Automação e integração** | n8n, APIs HTTP e JSON; UiPath em desenvolvimento |
-| **Dados** | Power BI, Power Query, Excel, SQL e SQLite; Python em desenvolvimento |
-| **Sistemas e gestão** | ERP Senior Sapiens, APS/MES, Microsoft Project, Spider Project, Scrum |
+| Análise de sistemas e processos | Business Analysis, BPMN, VSM, requisitos, regras de negócio, critérios de aceite |
+| Automação e integração | n8n, HTTP, APIs REST, JSON; UiPath em desenvolvimento |
+| Dados e indicadores | Power BI, Power Query, Excel, SQL e SQLite; Python em desenvolvimento |
+| Sistemas empresariais | ERP Senior Sapiens, APS/MES, Microsoft Project, Spider Project |
+| Excelência operacional e projetos | Lean Six Sigma, DMAIC, Scrum, gestão de projetos |
+| Desenvolvimento assistido por IA | Especificação, implementação incremental, revisão e validação de soluções |
 
-## Formação
+## Formação e credenciais
 
-**Certificações:** Lean Six Sigma Green Belt (PUC-Campinas), Professional Scrum Master I (Scrum.org), Gestão de Projetos (FGV), Fundamentals of Business Analysis (Coursera) e Automation Explorer (UiPath Academy).
-
-**Graduação:** Gestão da Produção Industrial (FATEC Sertãozinho). Em curso: Análise e Desenvolvimento de Sistemas (Estácio) e Engenharia de Agentes de IA (Alura).
+- **Lean Six Sigma Green Belt** — PUC-Campinas
+- **Professional Scrum Master I (PSM I)** — Scrum.org
+- Gestão de Projetos — FGV
+- Fundamentals of Business Analysis — Coursera
+- Automation Explorer — UiPath Academy
+- Gestão da Produção Industrial — FATEC Sertãozinho
+- Análise e Desenvolvimento de Sistemas — Estácio (em andamento)
 
 ---
 
-Busco oportunidades em processos, automação e análise de negócios, em modelo remoto ou híbrido. **[Fale comigo no LinkedIn](https://www.linkedin.com/in/gabrieljanuario-processos).**
+Aberto a oportunidades em **Análise de Sistemas e Processos, Business Analysis, Engenharia de Requisitos, Consultoria Funcional, Implantação de Sistemas e Transformação Digital**.
+
+[**Entre em contato pelo LinkedIn**](https://www.linkedin.com/in/gabrieljanuario-processos).
