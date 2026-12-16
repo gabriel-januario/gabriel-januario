@@ -31,7 +31,7 @@ Os dados são fictícios e gerados por código. Usei IA na programação e [expl
 
 ## Com o que trabalho
 
-| | |
+| Área | Ferramentas e métodos |
 |---|---|
 | **Processos e requisitos** | BPMN, VSM, DMAIC, regras de negócio, critérios e testes de aceitação |
 | **Automação e integração** | n8n, APIs HTTP e JSON; UiPath em desenvolvimento |
