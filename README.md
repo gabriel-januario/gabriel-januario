@@ -25,7 +25,7 @@ Antes de escolher a ferramenta, procuro entender o fluxo: por onde a informaçã
 | Etapa | O que faço |
 |---|---|
 | **1. Entender** | Mapeio o processo com quem executa e identifico gargalos, perdas e exceções |
-| **2. Definir** | Transformo a necessidade em requisitos, regras de negócio e critérios de aceite |
+| **2. Definir** | Transformo a necessidade em requisitos, regras de negócio e critérios de aceitação |
 | **3. Automatizar** | Simplifico primeiro; depois integro por API ou arquivo e uso robô de tela só quando não há outra entrada |
 | **4. Comprovar** | Testo os casos de erro, registro cada execução e acompanho o resultado por indicadores |
 
@@ -33,12 +33,12 @@ Antes de escolher a ferramenta, procuro entender o fluxo: por onde a informaçã
 
 Transforma registros operacionais pouco confiáveis em indicadores para decisão, da entrada do arquivo ao relatório.
 
-<a href="https://github.com/gabriel-januario/pulso"><img src="https://raw.githubusercontent.com/gabriel-januario/pulso/main/docs/img/visao-geral.jpg" alt="PULSO: visão geral de utilização, capacidade e perdas" width="100%"></a>
+<a href="https://github.com/gabriel-januario/pulso"><img src="https://raw.githubusercontent.com/gabriel-januario/pulso/main/docs/img/visao-geral.jpg?v=2" alt="PULSO: visão geral de utilização, capacidade e perdas" width="100%"></a>
 
 | O que observar | Onde está |
 |---|---|
 | **Requisitos e regras** | [15 grupos de regras de negócio](https://github.com/gabriel-januario/pulso/blob/main/docs/REGRAS-DE-NEGOCIO.md), com exemplos e exceções |
-| **Processo automatizado** | [Carga diária com n8n](https://github.com/gabriel-januario/pulso/blob/main/docs/AUTOMACAO.md): 10 regras de aceite, fila de revisão humana e alertas |
+| **Processo automatizado** | [Carga diária com n8n](https://github.com/gabriel-januario/pulso/blob/main/docs/AUTOMACAO.md): 10 regras de validação, fila de revisão humana e alertas |
 | **Dados** | Modelo relacional em SQLite, consultas SQL e base 100% fictícia gerada por código |
 | **Decisões técnicas** | [Registro das alternativas consideradas](https://github.com/gabriel-januario/pulso/blob/main/docs/ARQUITETURA.md) e dos motivos de cada escolha |
 | **Confiabilidade** | 110 testes automatizados, executados a cada publicação |
@@ -47,18 +47,18 @@ Transforma registros operacionais pouco confiáveis em indicadores para decisão
 
 ## Experiência que sustenta isso
 
-- **Controle digital implantado e auditado.** Na Brumazi, levantei necessidades com quatro áreas, defini requisitos e critérios de aceite, desenvolvi e implantei um controle digital aprovado em auditoria do Sistema de Gestão da Qualidade.
-- **Conciliação entre sistemas.** Reconciliei dados entre a ferramenta de programação e o ERP Senior, validando as divergências com as áreas.
+- **Controle digital implantado e auditado.** Na Brumazi, levantei necessidades com quatro áreas, defini requisitos e critérios de aceitação, desenvolvi e implantei um controle digital aprovado em auditoria do Sistema de Gestão da Qualidade.
+- **Conciliação entre sistemas.** Reconciliei dados entre a ferramenta de programação e o ERP Senior Sapiens, validando as divergências com as áreas.
 - **Prioridade com resultado.** Na Mult Engrenagens, a revisão de prioridades e o alinhamento entre áreas contribuíram para reduzir em cerca de 25% os atrasos.
 
 ## Ferramentas
 
 | Área | O que uso |
 |---|---|
-| Processos e requisitos | BPMN, VSM, DMAIC, regras de negócio, critérios de aceite, testes de aceitação |
+| Processos e requisitos | BPMN, VSM, DMAIC, regras de negócio, critérios de aceitação, testes de aceitação |
 | Automação e integração | n8n, APIs HTTP e JSON · UiPath (em desenvolvimento) |
 | Dados e BI | Power BI, Power Query, Excel, SQL e SQLite · Python (em desenvolvimento) |
-| Sistemas e gestão | ERP Senior, APS/MES, Microsoft Project, Spider Project, Scrum |
+| Sistemas e gestão | ERP Senior Sapiens, APS/MES, Microsoft Project, Spider Project, Scrum |
 
 ## Como uso IA
 
